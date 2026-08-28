@@ -6,6 +6,8 @@ Projeto estático em HTML5, CSS puro e JavaScript puro, preparado para GitHub e 
 Measurement ID instalado: `G-TKBT51E1NH`.
 Eventos implementados: `lead_whatsapp` (cliques comerciais) e `click_instagram`.
 
+Meta Pixel configurado com o ID `2890996541276051` e o evento padrão `PageView`.
+
 ## WhatsApp
 A copy fornecida contém a mensagem oficial, mas não informa o número oficial da Primviz. Por isso a V1 usa `https://wa.me/?text=...`, que abre o WhatsApp com a mensagem pronta. Para direcionar automaticamente ao número da Primviz, preencha `WHATSAPP_NUMBER` no início de `assets/js/script.js` com DDI + DDD + número, apenas dígitos.
 
@@ -25,7 +27,7 @@ O domínio final não foi informado. Para não inventar uma URL, a V1 não inclu
 - `manifest.webmanifest`
 
 ## Crédito
-Rodapé inclui “Feito pro Primviz →” apontando para https://primviz.com.br.
+Rodapé inclui “Feito por Primviz →” apontando para https://primviz.com.br.
 
 ## V1.1
 - Fundo claro revisado para branco puro.

@@ -61,3 +61,6 @@ footer{background:linear-gradient(135deg,#090909 0%,#081825 55%,#17142a 100%)}
 /* V1.2 refinements */
 .price strong{font-variant-numeric:lining-nums tabular-nums;letter-spacing:-.045em;font-feature-settings:'lnum' 1,'tnum' 1;transform:none}
 .price{gap:12px}.price small,.price span{font-weight:500}
+
+/* Mantém o desenho do WhatsApp centralizado geometricamente no botão flutuante. */
+.whatsapp-float svg{position:absolute;left:50%;top:50%;display:block;transform:translate(-50%,-50%)}
